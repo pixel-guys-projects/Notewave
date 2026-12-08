@@ -1,0 +1,6 @@
+{
+  "version": "0.1",
+  "build": "imp4a",
+  "ipaURL": "go",
+  "notes": "Fixes and beta features."
+}
